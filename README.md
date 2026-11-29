@@ -52,6 +52,14 @@ B.Tech student in **IT & Mathematical Innovation** at the University of Jammu (2
   <img src="n8n-tile.svg" alt="n8n" height="48" />
 </p>
 
+## Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=krishnasharmaaaa&show_icons=true&theme=dark" alt="Krishna's GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnasharmaaaa&theme=dark" alt="GitHub streak stats" />
+  <img src="https://leetcard.jacoblin.cool/KRISHNA1330?theme=dark" alt="KRISHNA1330 LeetCode stats" />
+</p>
+
 ## Currently
 
 - Exploring research and internship opportunities in AI, computer vision and IoT
