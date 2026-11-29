@@ -49,7 +49,7 @@ B.Tech student in **IT & Mathematical Innovation** at the University of Jammu (2
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,java,cpp,c,tailwind,redux,mongodb,mysql,postgres,redis,firebase,docker,git,github,figma,vercel,aws,gcp,flutter,pytorch,tensorflow,opencv,linux&theme=dark&perline=16" alt="Tech stack icons" />
   </a>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" height="48" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" height="48" />
 </p>
 
 ## Currently
