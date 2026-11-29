@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3a4a"/><stop offset="0.5" stop-color="#0f5a66"/><stop offset="1" stop-color="#08303f"/></linearGradient>
+<radialGradient id="glow" cx="0.3" cy="0.2" r="0.8"><stop offset="0" stop-color="#6fe3d8" stop-opacity="0.35"/><stop offset="1" stop-color="#6fe3d8" stop-opacity="0"/></radialGradient>
+<g id="koi">
+ <path d="M-10,0 C-30,-18 -52,-14 -62,0 C-52,14 -30,18 -10,0Z" fill="currentColor" opacity="0.8"><animateTransform attributeName="transform" type="rotate" values="-14 -10 0;14 -10 0;-14 -10 0" dur="0.9s" repeatCount="indefinite"/></path>
+ <ellipse cx="-24" cy="-9" rx="8" ry="4" fill="currentColor" opacity="0.7" transform="rotate(-30 -24 -9)"/>
+ <ellipse cx="-24" cy="9" rx="8" ry="4" fill="currentColor" opacity="0.7" transform="rotate(30 -24 9)"/>
+ <ellipse cx="0" cy="0" rx="32" ry="11" fill="currentColor"/>
+ <ellipse cx="-4" cy="-3" rx="11" ry="5" fill="#fff" opacity="0.55"/>
+ <ellipse cx="14" cy="2" rx="7" ry="4" fill="#222" opacity="0.45"/>
+ <circle cx="26" cy="-4" r="1.8" fill="#111"/><circle cx="26" cy="4" r="1.8" fill="#111"/>
+</g>
+<g id="pad"><circle r="22" fill="#2f8f4e"/><path d="M0,0 L22,-6 A22,22 0 0 1 22,6Z" fill="#0f5a66"/><circle cx="-6" cy="-4" r="4" fill="#ff8fb1"/></g>
+</defs>
+<rect width="900" height="300" rx="18" fill="url(#w)"/>
+<rect width="900" height="300" rx="18" fill="url(#glow)"/>
+<g fill="none" stroke="#9ff3ea" stroke-opacity="0.5" stroke-width="1.5">
+ <circle cx="220" cy="150" r="5"><animate attributeName="r" values="5;60" dur="5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.6;0" dur="5s" repeatCount="indefinite"/></circle>
+ <circle cx="640" cy="90" r="5"><animate attributeName="r" values="5;70" dur="6.5s" begin="-2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.6;0" dur="6.5s" begin="-2s" repeatCount="indefinite"/></circle>
+ <circle cx="520" cy="240" r="5"><animate attributeName="r" values="5;55" dur="5.5s" begin="-4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.6;0" dur="5.5s" begin="-4s" repeatCount="indefinite"/></circle>
+</g>
+<use href="#pad" x="60" y="250"><animateTransform attributeName="transform" type="rotate" values="0 60 250;6 60 250;0 60 250" dur="8s" repeatCount="indefinite"/></use>
+<use href="#pad" x="850" y="60"/><use href="#pad" x="840" y="270"/>
+<text x="450" y="28" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#d9fffb" opacity="0.9">krishnasharmaaaa's koi pond: each koi is one of my repos</text>
+
+<path id="pkoi-pond" d="M120,90 C260,30 420,60 520,110 C640,170 760,150 800,100 C840,40 700,30 560,60 C400,95 260,170 120,90 Z" fill="none"/>
+<g color="#ff7a1a"><use href="#koi"><animateMotion dur="26s" begin="0s" repeatCount="indefinite" rotate="auto"><mpath href="#pkoi-pond"/></animateMotion></use></g>
+<text font-family="Consolas,Menlo,monospace" font-size="13" fill="#ffffff" stroke="#08303f" stroke-width="3" paint-order="stroke" text-anchor="middle" dy="-22"><animateMotion dur="26s" begin="0s" repeatCount="indefinite"><mpath href="#pkoi-pond"/></animateMotion>koi-pond</text>
+<path id="pYolov11" d="M780,210 C650,260 500,240 400,200 C280,150 160,190 140,235 C120,275 260,285 400,255 C540,225 680,170 780,210 Z" fill="none"/>
+<g color="#f2f2f2"><use href="#koi"><animateMotion dur="30s" begin="-8s" repeatCount="indefinite" rotate="auto"><mpath href="#pYolov11"/></animateMotion></use></g>
+<text font-family="Consolas,Menlo,monospace" font-size="13" fill="#ffffff" stroke="#08303f" stroke-width="3" paint-order="stroke" text-anchor="middle" dy="-22"><animateMotion dur="30s" begin="-8s" repeatCount="indefinite"><mpath href="#pYolov11"/></animateMotion>Yolov11</text>
+<path id="pMathLab" d="M450,40 C560,20 700,60 740,140 C770,200 640,230 540,180 C440,130 330,100 330,70 C330,50 390,50 450,40 Z" fill="none"/>
+<g color="#e23d3d"><use href="#koi"><animateMotion dur="34s" begin="-15s" repeatCount="indefinite" rotate="auto"><mpath href="#pMathLab"/></animateMotion></use></g>
+<text font-family="Consolas,Menlo,monospace" font-size="13" fill="#ffffff" stroke="#08303f" stroke-width="3" paint-order="stroke" text-anchor="middle" dy="-22"><animateMotion dur="34s" begin="-15s" repeatCount="indefinite"><mpath href="#pMathLab"/></animateMotion>MathLab</text>
+<path id="pportfolio" d="M200,200 C300,140 380,170 470,215 C560,255 700,262 740,225 C780,185 640,150 520,150 C380,150 300,260 200,200 Z" fill="none"/>
+<g color="#ffc13a"><use href="#koi"><animateMotion dur="28s" begin="-20s" repeatCount="indefinite" rotate="auto"><mpath href="#pportfolio"/></animateMotion></use></g>
+<text font-family="Consolas,Menlo,monospace" font-size="13" fill="#ffffff" stroke="#08303f" stroke-width="3" paint-order="stroke" text-anchor="middle" dy="-22"><animateMotion dur="28s" begin="-20s" repeatCount="indefinite"><mpath href="#pportfolio"/></animateMotion>portfolio</text>
+</svg>
